@@ -1,5 +1,7 @@
 # 如何使用
 
+这里使用像 Yii 验证类似的配置规则
+
 <a name="how-to-use1"></a>
 ## 方式1: 直接使用类 `Validation`
 
