@@ -24,7 +24,7 @@ class SomeController
             ['freeTime', 'number|min:10'],
         ]);
 
-        if ($v->fail()) {
+        if ($v->isFail()) {
             var_dump($v->getErrors());
             var_dump($v->firstError());
         }
@@ -135,7 +135,7 @@ class PageRequest extends FieldValidation
 $v = PageRequest::check($_POST);
 
 // 验证失败
-if ($v->fail()) {
+if ($v->isFail()) {
     var_dump($v->getErrors());
     var_dump($v->firstError());
 }
